@@ -1,0 +1,630 @@
+{
+  "array_count": 66,
+  "arrays": [
+    {
+      "asset_key": "classifier__0__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "classifier.0.bias"
+    },
+    {
+      "asset_key": "classifier__0__weight",
+      "dtype": "float32",
+      "parameter_count": 16384,
+      "shape": [
+        64,
+        256
+      ],
+      "source_key": "classifier.0.weight"
+    },
+    {
+      "asset_key": "classifier__2__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "classifier.2.bias"
+    },
+    {
+      "asset_key": "classifier__2__weight",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "classifier.2.weight"
+    },
+    {
+      "asset_key": "classifier__4__bias",
+      "dtype": "float32",
+      "parameter_count": 2,
+      "shape": [
+        2
+      ],
+      "source_key": "classifier.4.bias"
+    },
+    {
+      "asset_key": "classifier__4__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        2,
+        64
+      ],
+      "source_key": "classifier.4.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__continuous_encoder__0__bias",
+      "dtype": "float32",
+      "parameter_count": 16,
+      "shape": [
+        16
+      ],
+      "source_key": "clinical_encoder.continuous_encoder.0.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__continuous_encoder__0__weight",
+      "dtype": "float32",
+      "parameter_count": 32,
+      "shape": [
+        16,
+        2
+      ],
+      "source_key": "clinical_encoder.continuous_encoder.0.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__continuous_encoder__2__bias",
+      "dtype": "float32",
+      "parameter_count": 16,
+      "shape": [
+        16
+      ],
+      "source_key": "clinical_encoder.continuous_encoder.2.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__continuous_encoder__2__weight",
+      "dtype": "float32",
+      "parameter_count": 16,
+      "shape": [
+        16
+      ],
+      "source_key": "clinical_encoder.continuous_encoder.2.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__0__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "clinical_encoder.projection.0.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__0__weight",
+      "dtype": "float32",
+      "parameter_count": 1536,
+      "shape": [
+        64,
+        24
+      ],
+      "source_key": "clinical_encoder.projection.0.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__2__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "clinical_encoder.projection.2.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__2__weight",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "clinical_encoder.projection.2.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "clinical_encoder.projection.4.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__4__weight",
+      "dtype": "float32",
+      "parameter_count": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "source_key": "clinical_encoder.projection.4.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "clinical_encoder.projection.6.bias"
+    },
+    {
+      "asset_key": "clinical_encoder__projection__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "clinical_encoder.projection.6.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__t_stage_embedding__weight",
+      "dtype": "float32",
+      "parameter_count": 32,
+      "shape": [
+        8,
+        4
+      ],
+      "source_key": "clinical_encoder.t_stage_embedding.weight"
+    },
+    {
+      "asset_key": "clinical_encoder__type_embedding__weight",
+      "dtype": "float32",
+      "parameter_count": 16,
+      "shape": [
+        4,
+        4
+      ],
+      "source_key": "clinical_encoder.type_embedding.weight"
+    },
+    {
+      "asset_key": "cross_attention__attention__in_proj_bias",
+      "dtype": "float32",
+      "parameter_count": 384,
+      "shape": [
+        384
+      ],
+      "source_key": "cross_attention.attention.in_proj_bias"
+    },
+    {
+      "asset_key": "cross_attention__attention__in_proj_weight",
+      "dtype": "float32",
+      "parameter_count": 49152,
+      "shape": [
+        384,
+        128
+      ],
+      "source_key": "cross_attention.attention.in_proj_weight"
+    },
+    {
+      "asset_key": "cross_attention__attention__out_proj__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "cross_attention.attention.out_proj.bias"
+    },
+    {
+      "asset_key": "cross_attention__attention__out_proj__weight",
+      "dtype": "float32",
+      "parameter_count": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source_key": "cross_attention.attention.out_proj.weight"
+    },
+    {
+      "asset_key": "cross_attention__normalization__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "cross_attention.normalization.bias"
+    },
+    {
+      "asset_key": "cross_attention__normalization__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "cross_attention.normalization.weight"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__0__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.0.bias"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__0__weight",
+      "dtype": "float32",
+      "parameter_count": 11904,
+      "shape": [
+        128,
+        93
+      ],
+      "source_key": "ct_original_encoder.network.0.weight"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__2__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.2.bias"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__2__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.2.weight"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.4.bias"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__4__weight",
+      "dtype": "float32",
+      "parameter_count": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source_key": "ct_original_encoder.network.4.weight"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.6.bias"
+    },
+    {
+      "asset_key": "ct_original_encoder__network__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_original_encoder.network.6.weight"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__0__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "ct_shape_encoder.network.0.bias"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__0__weight",
+      "dtype": "float32",
+      "parameter_count": 896,
+      "shape": [
+        64,
+        14
+      ],
+      "source_key": "ct_shape_encoder.network.0.weight"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__2__bias",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "ct_shape_encoder.network.2.bias"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__2__weight",
+      "dtype": "float32",
+      "parameter_count": 64,
+      "shape": [
+        64
+      ],
+      "source_key": "ct_shape_encoder.network.2.weight"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_shape_encoder.network.4.bias"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__4__weight",
+      "dtype": "float32",
+      "parameter_count": 8192,
+      "shape": [
+        128,
+        64
+      ],
+      "source_key": "ct_shape_encoder.network.4.weight"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_shape_encoder.network.6.bias"
+    },
+    {
+      "asset_key": "ct_shape_encoder__network__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_shape_encoder.network.6.weight"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__0__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_transformed_encoder.network.0.bias"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__0__weight",
+      "dtype": "float32",
+      "parameter_count": 142848,
+      "shape": [
+        256,
+        558
+      ],
+      "source_key": "ct_transformed_encoder.network.0.weight"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__2__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_transformed_encoder.network.2.bias"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__2__weight",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_transformed_encoder.network.2.weight"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_transformed_encoder.network.4.bias"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__4__weight",
+      "dtype": "float32",
+      "parameter_count": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source_key": "ct_transformed_encoder.network.4.weight"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_transformed_encoder.network.6.bias"
+    },
+    {
+      "asset_key": "ct_transformed_encoder__network__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_transformed_encoder.network.6.weight"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__0__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_wavelet_encoder.network.0.bias"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__0__weight",
+      "dtype": "float32",
+      "parameter_count": 190464,
+      "shape": [
+        256,
+        744
+      ],
+      "source_key": "ct_wavelet_encoder.network.0.weight"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__2__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_wavelet_encoder.network.2.bias"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__2__weight",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "ct_wavelet_encoder.network.2.weight"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_wavelet_encoder.network.4.bias"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__4__weight",
+      "dtype": "float32",
+      "parameter_count": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source_key": "ct_wavelet_encoder.network.4.weight"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_wavelet_encoder.network.6.bias"
+    },
+    {
+      "asset_key": "ct_wavelet_encoder__network__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "ct_wavelet_encoder.network.6.weight"
+    },
+    {
+      "asset_key": "path_encoder__network__0__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "path_encoder.network.0.bias"
+    },
+    {
+      "asset_key": "path_encoder__network__0__weight",
+      "dtype": "float32",
+      "parameter_count": 196608,
+      "shape": [
+        256,
+        768
+      ],
+      "source_key": "path_encoder.network.0.weight"
+    },
+    {
+      "asset_key": "path_encoder__network__2__bias",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "path_encoder.network.2.bias"
+    },
+    {
+      "asset_key": "path_encoder__network__2__weight",
+      "dtype": "float32",
+      "parameter_count": 256,
+      "shape": [
+        256
+      ],
+      "source_key": "path_encoder.network.2.weight"
+    },
+    {
+      "asset_key": "path_encoder__network__4__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "path_encoder.network.4.bias"
+    },
+    {
+      "asset_key": "path_encoder__network__4__weight",
+      "dtype": "float32",
+      "parameter_count": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source_key": "path_encoder.network.4.weight"
+    },
+    {
+      "asset_key": "path_encoder__network__6__bias",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "path_encoder.network.6.bias"
+    },
+    {
+      "asset_key": "path_encoder__network__6__weight",
+      "dtype": "float32",
+      "parameter_count": 128,
+      "shape": [
+        128
+      ],
+      "source_key": "path_encoder.network.6.weight"
+    }
+  ],
+  "conversion_script_version": "1.0.0",
+  "ensemble_enabled": false,
+  "member_count": 1,
+  "model_architecture": "attention_path_ct_clinical",
+  "parameter_count": 763842,
+  "research_use_only": true,
+  "runtime_asset_file": "model_runtime.npz",
+  "runtime_framework": "numpy",
+  "selected_seed": 2024,
+  "source_framework": "pytorch",
+  "threshold": 0.3529504342004657,
+  "threshold_recalibrated": false
+}
