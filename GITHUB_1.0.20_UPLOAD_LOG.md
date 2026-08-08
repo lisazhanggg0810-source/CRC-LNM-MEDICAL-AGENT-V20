@@ -99,3 +99,30 @@ git ls-remote --heads --tags origin
 ## 6. 结论
 
 1.0.20 已通过独立仓库与 1.0.19 测试基线隔离。V20 仓库的 `main` 包含完整受控源码，`v1.0.20` 锁定完整代码快照；所有异常、重试和修正均记录在本文档中。
+
+## 7. GitHub Release 发布与最终核对
+
+通过 GitHub Release 页面选择已有标签 `v1.0.20`，填写发布标题和说明，并上传以下 3 个本地正式构建附件：
+
+- `crc_lnm_medical_agent-1.0.20-py3-none-any.whl`
+- `crc_lnm_medical_agent-1.0.20.tar.gz`
+- `crc-lnm-medical-agent-1.0.20-source.zip`
+
+Release 已发布为 Latest：
+
+<https://github.com/lisazhanggg0810-source/CRC-LNM-MEDICAL-AGENT-V20/releases/tag/v1.0.20>
+
+GitHub 页面显示标签指向完整源码提交 `33a95fbfc8c067f8cc0dcccbe09f7238637029ad`。附件最终核对：
+
+```text
+crc_lnm_medical_agent-1.0.20-py3-none-any.whl
+sha256:d5cbf0ce541e89b2ee71e2923d3a22cde9f5713df8b994c2237e48f9e5fff452
+
+crc_lnm_medical_agent-1.0.20.tar.gz
+sha256:bcd479e5af71b7e06346fc8809322fd863821137b8f0aa3cc5902ed1306531b4
+
+crc-lnm-medical-agent-1.0.20-source.zip
+sha256:240840e6e22019f07aa5c9b6fe1c5f358c412f09ec9245c6bf3196a86806c89f
+```
+
+以上 SHA256 与上传前本地正式产物完全一致。GitHub 另外自动提供标签源码的 zip 和 tar.gz，因此 Release 页面共显示 5 个 Assets。
